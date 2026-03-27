@@ -1,0 +1,23 @@
+# requirements_fixed.txt
+# Core Astronomy
+skyfield
+astropy
+sgp4
+
+# Numerical Computing
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+pillow
+
+# Utilities
+pytz
+python-dateutil
+requests
+tqdm
+colorama
+tabulate
+astroquery
